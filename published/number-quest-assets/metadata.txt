@@ -1,0 +1,149 @@
+════════════════════════════════════════════════════════
+  NUMBER QUEST — COMPLETE APP METADATA
+════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STORE LISTING BASICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+App Title:          Number Quest: Learn Numbers Fast
+Developer Name:     [Your Studio / Name]
+Category:           Education
+Sub-category:       Language & Vocabulary / Brain Games
+Content Rating:     Everyone (ESRB) / PEGI 3
+Target Age Group:   5–35 years old
+  └─ Primary:       5–12 (children learning numbers)
+  └─ Secondary:     13–35 (language learners, casual)
+In-App Purchases:   No
+Ads:                No
+Account Required:   No
+Internet Required:  No (offline play)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PACKAGE NAME OPTIONS  (pick one)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Recommended:   com.yourname.numberquest
+Alternative 1: com.yourname.learn_numbers
+Alternative 2: io.yourname.numberquest
+Alternative 3: com.yourname.numquest
+
+  ✦ Use lowercase letters and dots only
+  ✦ Cannot be changed after first publish
+  ✦ Should reflect your developer identity
+  ✦ Avoid generic names that are already taken
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+VERSION NAMING STRATEGY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Format: MAJOR.MINOR.PATCH
+
+v1.0.0  — Initial release
+v1.1.0  — New language added / major feature
+v1.1.1  — Bug fix / small patch
+v1.2.0  — New game mode / UI refresh
+v2.0.0  — Full redesign or architecture change
+
+Version Code (integer, must increase each upload):
+  Build 1   → versionCode 1  (v1.0.0)
+  Build 2   → versionCode 2  (v1.0.1)
+  ...always increment by 1
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+APP TITLE VARIATIONS TO TEST (A/B)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Option A:  Number Quest: Learn Numbers Fast          ← recommended
+Option B:  Number Quest – Kids Number Game
+Option C:  Number Quest: Arabic & French Numbers
+Option D:  NumberQuest – Hear, Type & Learn
+
+  ✦ Option A has broadest appeal + clear value prop
+  ✦ Option C is ideal if targeting language learners specifically
+  ✦ Keep under 30 chars for full display on all devices
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+GOOGLE PLAY STORE PUBLISH CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1 — GOOGLE PLAY CONSOLE SETUP
+  ☐ Create Google Play Developer Account ($25 one-time fee)
+  ☐ Complete identity verification
+  ☐ Accept Developer Distribution Agreement
+
+STEP 2 — APP BUNDLE / APK
+  ☐ Build release APK or AAB (App Bundle — preferred)
+      flutter build appbundle --release
+  ☐ Sign with keystore (keep keystore file safe forever!)
+      keytool -genkey -v -keystore upload-keystore.jks ...
+  ☐ Enable minification (shrinkResources + minifyEnabled in build.gradle)
+  ☐ Test on at least 2 physical devices before upload
+  ☐ Set targetSdkVersion to latest (API 34+)
+  ☐ Set minSdkVersion 21 (Android 5.0+) for max compatibility
+
+STEP 3 — STORE LISTING
+  ☐ App title (max 30 chars) ← from this file
+  ☐ Short description (max 80 chars) ← from description.txt
+  ☐ Full description (max 4000 chars) ← from description.txt
+  ☐ App icon 512×512 PNG ← icons/play_store_512.png
+  ☐ Feature graphic 1024×500 PNG (optional but recommended)
+  ☐ Screenshots × 2–8 per device type ← screenshots/ folder
+      Required: Phone screenshots (1080×1920)
+      Optional: 7-inch tablet, 10-inch tablet
+  ☐ Select category: Education
+  ☐ Add content rating questionnaire answers
+  ☐ Set target audience: Children + Adults
+
+STEP 4 — PRICING & DISTRIBUTION
+  ☐ Free / Paid: Free
+  ☐ Countries: All countries (or restrict if needed)
+  ☐ Contains ads: No
+  ☐ In-app purchases: No
+
+STEP 5 — APP CONTENT / POLICY
+  ☐ Privacy policy URL (required even for no-data apps)
+      → Host a simple page at your website or use a generator
+  ☐ Complete Data Safety form:
+      - Does app collect user data? → No (if offline-only)
+      - Does app share user data? → No
+  ☐ Target audience declaration (if under 13):
+      → Enable "Designed for Families" program for extra visibility
+
+STEP 6 — RELEASE
+  ☐ Create Internal Testing track first
+  ☐ Invite 3–5 testers, fix any issues
+  ☐ Promote to Open Testing (optional, builds reviews)
+  ☐ Submit for Production review
+  ☐ Review takes 1–7 days for new apps
+
+STEP 7 — POST-LAUNCH ASO
+  ☐ Respond to all user reviews within 24 hours
+  ☐ Monitor keyword rankings weekly
+  ☐ Update screenshots seasonally
+  ☐ Ship v1.1 within 30 days with improvements from reviews
+  ☐ Enable Play Store A/B testing for icon/description
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REQUIRED PERMISSIONS DECLARATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+This app requires:
+  INTERNET            — Optional, for TTS fallback on some devices
+                        (declare as "not required for core function")
+  No other permissions needed for offline TTS + local gameplay
+
+  In AndroidManifest.xml:
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- No microphone, storage, contacts, location needed -->
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DATA SAFETY FORM ANSWERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Does your app collect or share user data?
+  → No data collected, No data shared
+
+Types of data collected: None
+  (no name, email, location, device ID, or usage analytics)
+
+Is data encrypted in transit? N/A
+Is data deleted on request? N/A
+
+  ✦ This clean data profile is a SELLING POINT — mention it in
+    your description: "No account required. No data collected."
+

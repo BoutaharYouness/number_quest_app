@@ -1,0 +1,48 @@
+name: number_quest
+description: >
+  A Flutter quiz app that helps Arabic speakers improve their ability to
+  understand spoken numbers in French, English, and Arabic via TTS.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State Management ─────────────────────────────────────────────────────
+  flutter_riverpod: ^2.4.9
+
+  # ── Text-to-Speech ───────────────────────────────────────────────────────
+  flutter_tts: ^4.0.2
+
+  # ── Local Storage (score history + theme preference) ─────────────────────
+  shared_preferences: ^2.2.2
+
+  # ── UI / Design ──────────────────────────────────────────────────────────
+  google_fonts: ^6.1.0           # Poppins font family
+  flutter_animate: ^4.5.0        # Declarative animations
+  gap: ^3.0.1                    # Clean spacing widget
+
+  # ── Utilities ────────────────────────────────────────────────────────────
+  uuid: ^4.3.3                   # Unique IDs for quiz sessions
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets directory (reserved for future sound files)
+  assets:
+    - assets/sounds/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/play_store_512.png"
